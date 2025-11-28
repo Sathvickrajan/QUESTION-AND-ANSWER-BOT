@@ -4,7 +4,7 @@ import os
 from dotenv import load_dotenv
 load_dotenv()
 
-llm = ChatGroq(model="openai/gpt-oss-20b", api_key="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")
+llm = ChatGroq(model="openai/gpt-oss-20b", api_key=os.getenv("GROQ_API_KEY"))
 
 def chatting_llm(state):
     prompt = ChatPromptTemplate.from_messages(
